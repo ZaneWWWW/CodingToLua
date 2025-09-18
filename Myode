@@ -1,0 +1,88 @@
+--[[
+print("Please enter a sentence.")
+sentence = io.read()
+
+print("Original sentence: " .. sentence)
+
+print("New sentence: " .. string.upper(sentence))
+--]]
+----------------------------------
+--[[
+print("Choose 2 numbers:")
+
+num1 = io.read()
+
+num2 = io.read()
+
+print("Your numbers: " .. num1 .. " " .. num2)
+
+answer = num1 + num2
+
+print("Your total is: " .. answer)
+--]]
+-------------------------------
+--[[
+while answer = y do
+  print("Enter your number")
+  number = io.read()
+    total+= number
+  print("Continue?")
+  answer = io.read()
+  end
+print(number)
+--]]
+------------------------------
+--[[
+total = 0
+while true do
+    print("Enter a number (or type 'done' to finish):")
+     input = io.read()
+
+    if input == "done" then
+        break
+    end
+
+     number = tonumber(input)
+    if number then
+        total = total + number
+    else
+        print("Invalid input. Please enter a number or 'done'.")
+    end
+end
+
+print("The total sum is: " .. total)
+--]]
+------------
+--[[
+continueVal = "y"
+
+while continueVal ~= "n" do
+  print("Give me a max value: ")
+  maxValue = tonumber(io.read())
+  randomValue = math.random(0, maxValue)
+  print (randomValue)
+print("Do you want to do another number?")
+continueVal = io.read()
+end
+--]]
+-----------------------------------
+rightVal = 0
+leftVal = 0
+
+for i = 1, 10 do
+
+answer = math.random(0,100)
+
+if answer % 2 == 0 then
+  rightVal = rightVal + 1
+
+else
+  leftVal = leftVal +1
+end
+
+end
+
+
+print("Right: " .. rightVal)
+
+print("Left: " .. leftVal)
